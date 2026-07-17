@@ -1,4 +1,4 @@
-# Hi 👋, I'm Yoyo Singh
+# Hi 👋, I'm Vikas Kumar
 
 ## Java Backend Developer | React Developer
 
